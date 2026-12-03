@@ -6,7 +6,12 @@
 
 ## Sobre mim:
 
-Olá, meu nome é Edmilson e sou um entusiasta da Tecnologia da Informação. Sou formado em Tecnólogo em Processamento de Dados, possuo pós-graduação em Análise de Sistemas e um MBA em Gestão Empresarial e Inteligência Organizacional. Com mais de 15 anos de experiência como desenvolvedor, desenvolvi habilidades para trabalhar de forma colaborativa em equipes, entregando não apenas código de alta qualidade, mas também contribuindo com análises estratégicas que alinham equipes e empresas para alcançar o sucesso. Estou constantemente em busca de aprendizado para garantir a qualidade e escalabilidade dos meus projetos.
+Olá! Sou Edmilson Correia Melo, profissional de Tecnologia da Informação, formado em Processamento de Dados, especialista em Análise de Sistemas e com MBA em Gestão Empresarial e Inteligência Organizacional.
+Possuo mais de 15 anos de experiência em desenvolvimento de software, análise de sistemas e implementação de soluções tecnológicas.
+Atualmente, atuo no Banese com homologação técnica de aplicações mobile, realizando testes funcionais, de integração e de APIs REST, análise de serviços e criação de mocks utilizando CAAPI Gateway. Trabalho também com ferramentas como Elastic Stack (ELK), Swagger e Bruno.
+Tenho experiência em desenvolvimento Full Stack com JavaScript, React.js, Node.js, PHP, HTML, CSS, MySQL e PostgreSQL, além de Git e GitHub.
+Minha trajetória também inclui experiências em gestão empresarial, docência e orientação técnica, desenvolvendo habilidades de comunicação, colaboração, liderança e visão de negócio.
+Sou movido por desafios e aprendizado contínuo, buscando contribuir com soluções de qualidade, compartilhar conhecimentos e evoluir profissionalmente.
 
 <div align="center">  
   <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=Edmilson2606&show_icons=true&count_private=true&hide_border=true&title_color=0b64bf&icon_color=0b64bf&text_color=fff&bg_color=9dc1e5" /> 
