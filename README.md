@@ -7,7 +7,7 @@
 ## Sobre mim:
 
 Olá! Sou Edmilson Correia Melo, profissional de Tecnologia da Informação, formado em Processamento de Dados, especialista em Análise de Sistemas e com MBA em Gestão Empresarial e Inteligência Organizacional.
-Possuo mais de 15 anos de experiência em desenvolvimento de software, análise de sistemas e implementação de soluções tecnológicas.
+Possuo mais de 17 anos de experiência em desenvolvimento de software, análise de sistemas e implementação de soluções tecnológicas.
 Atualmente, atuo no Banese com homologação técnica de aplicações mobile, realizando testes funcionais, de integração e de APIs REST, análise de serviços e criação de mocks utilizando CAAPI Gateway. Trabalho também com ferramentas como Elastic Stack (ELK), Swagger e Bruno.
 Tenho experiência em desenvolvimento Full Stack com JavaScript, React.js, Node.js, PHP, HTML, CSS, MySQL e PostgreSQL, além de Git e GitHub.
 Minha trajetória também inclui experiências em gestão empresarial, docência e orientação técnica, desenvolvendo habilidades de comunicação, colaboração, liderança e visão de negócio.
